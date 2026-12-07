@@ -21,7 +21,7 @@ RUN apt-get update \
 COPY pyproject.toml ./
 
 # Install dependencies using pip
-RUN pip install --no-cache-dir fastapi[standard]==0.116.1 psycopg[binary]==3.2.9 uvicorn[standard]==0.35.0
+RUN pip install --no-cache-dir fastapi[standard]==0.165.2 psycopg[binary]==3.2.9 uvicorn[standard]==0.35.0
 
 # Copy application code
 COPY . .
